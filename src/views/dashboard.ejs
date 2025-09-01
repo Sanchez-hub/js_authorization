@@ -1,0 +1,9 @@
+<html>
+  <body>
+    <h1>Welcome, <%= user.email %>!</h1>
+    <p>Тепер ви залогінені і бачите цей контент</p>
+    <form action="/api/auth/logout" method="POST">
+  <button type="submit">Logout</button>
+</form>
+  </body>
+</html>
