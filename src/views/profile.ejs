@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .profile-card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; max-width: 400px; }
+        .btn { background: #007bff; color: white; padding: 10px 15px; text-decoration: none; border-radius: 4px; }
+        .btn-danger { background: #dc3545; }
+        nav { margin-bottom: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; color: #007bff; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">Головна</a>
+        <a href="/profile">Профіль</a>
+    </nav>
+
+    <div class="profile-card">
+        <h1>Мій профіль</h1>
+        <p><strong>Email:</strong> <%= user.email %></p>
+        <p><strong>ID:</strong> <%= user.id %></p>
+        
+        <div style="margin-top: 20px;">
+            <form action="/logout" method="POST" style="display: inline;">
+                <button type="submit" class="btn btn-danger">Вийти</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
